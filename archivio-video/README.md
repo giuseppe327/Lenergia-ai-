@@ -1,7 +1,7 @@
 # Archivio video
 
 Informazioni raccolte dai video, divise per argomento.
-Ultimo aggiornamento: 25 dicembre 2026. Video archiviati: 5.
+Ultimo aggiornamento: 25 dicembre 2026. Video archiviati: 6.
 
 ## Indice
 
@@ -15,6 +15,9 @@ Ultimo aggiornamento: 25 dicembre 2026. Video archiviati: 5.
 
 ### 03 - AI che usa il computer
 - [Skydive di ChatGPT](03-ai-che-usa-il-computer/skydive.md) - Gabbo Cosentino
+
+### 04 - Creare video con l'AI
+- [Shorts con Claude e OpenArt](04-creare-video-con-ai/claude-openart-shorts.md) - Kayden
 
 ## Come leggere le schede
 - **Dal video**: ciò che dice o mostra il video. Sono affermazioni dell'autore.
