@@ -32,3 +32,20 @@ Fonti:
 ## A cosa può servire
 Lavori ripetitivi tra programmi non collegati, restando davanti allo schermo.
 Attenzione ai dati dei clienti visibili sullo schermo.
+
+## Come averlo dall'Italia (aggiunto il 25 dicembre 2026, non viene dal video)
+Plus e Pro personali: non disponibile nell'Unione Europea. Serve ChatGPT Business.
+
+| Posto Business | Al mese per persona | Skydive |
+|---|---|---|
+| Standard | 25 $ (20 $ con un anno) | Prova fino a 1 ora a settimana, solo fino al 2 gennaio 2027 |
+| Premium | 125 $ (100 $ con un anno) | Incluso, circa 5 ore a settimana |
+
+Basta un posto. Passi: creare lo spazio Business su chatgpt.com, installare
+l'app per computer, aprire Skydive, autorizzare schermo, controllo e microfono.
+Secondo alcune fonti sul Mac serve macOS 26 o successivo.
+
+Fonti:
+- https://openai.com/index/meet-skydive
+- https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business
+- https://contextbolt.com/blog/chatgpt-skydive-uk (fonte esterna, per la prova)
