@@ -28,6 +28,9 @@ Ultimo aggiornamento: 25 dicembre 2026. Video archiviati: 14.
 ### 06 - Crescere sui social
 - [La formula del video virale](06-crescere-sui-social/formula-video-virale.md) - Anna Gyrol
 
+### 07 - Regole per guadagnare (non da video)
+- [Regole di monetizzazione](07-regole-per-guadagnare/regole-monetizzazione.md)
+
 ## Come leggere le schede
 - **Dal video**: ciò che dice o mostra il video. Sono affermazioni dell'autore.
 - **Controllato altrove**: ciò che è stato cercato fuori dal video, con le fonti.
